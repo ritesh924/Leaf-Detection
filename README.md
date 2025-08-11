@@ -1,2 +1,2 @@
-# Leaf-Detection
-detection for Leaf
+# Detection-OF-Leaf
+leaf Detection
